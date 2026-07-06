@@ -1,0 +1,20 @@
+<core:FragmentDefinition xmlns:core= "sap.ui.core" xmlns="sap.m" xmlns:f= "sap.ui.layout.form">
+<!--select allows one item selection, first item is already selected, doesnt allow custom data-->
+                        <Select items="{/cities}">
+                            <items>
+                                <core:Item key="{name}" text="{name}" />
+                            </items>
+                        </Select>
+                        <!--combobox allows us to type custom data input + dropdown--> 
+                        <ComboBox items="{/cities}">
+                            <items>
+                                <core:Item key="{name}" text="{name}" />
+                            </items>
+                        </ComboBox>   
+                         <!--Multicombobox allows us to type custom data input + dropdown--> 
+                        <MultiComboBox items="{/cities}">
+                            <items>
+                                <core:Item key="{name}" text="{name}" />
+                            </items>
+                        </MultiComboBox> 
+</core:FragmentDefinition>
